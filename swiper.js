@@ -2,7 +2,7 @@
     const sliders = document.querySelectorAll('[slider="section"]');
     if (!sliders.length) return;
 
-    // Cache the root font size once for REM conversions - test 2
+    // Cache the root font size once for REM conversions - test 3
     const htmlFontSize = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
 
     // Optimized helper function
